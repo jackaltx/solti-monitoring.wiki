@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Monitoring Stack
+# Solti Monitoring Stack
 
 This repository contains an Ansible collection for deploying and managing a complete monitoring stack using industry-standard tools. The stack provides comprehensive metrics collection, log aggregation, and monitoring capabilities.
 
@@ -110,4 +109,4 @@ MIT License - See [LICENSE](LICENSE) for details
 Last updated: {{ ansible_date_time.iso8601 if ansible_date_time is defined else "2024-12-16" }}
 =======
 Welcome to the solte_monitoring wiki!
->>>>>>> 14f57acbe6e547d82eecc08c5933aacebcd36d61
+
