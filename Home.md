@@ -106,7 +106,4 @@ MIT License - See [LICENSE](LICENSE) for details
 - Review existing [Issues](issues)
 
 ---
-Last updated: {{ ansible_date_time.iso8601 if ansible_date_time is defined else "2024-12-16" }}
-=======
-Welcome to the solte_monitoring wiki!
 
