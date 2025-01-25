@@ -15,13 +15,13 @@ Named after Sir Georg Solti, renowned for his precise and analytical conducting 
 ## Project Structure
 ```
 solti/
-├── solti-monitor/      # System monitoring and metrics collection
+├── solti-monitoring/   # System monitoring and metrics collection
 ├── solti-conductor/    # Proxmox management and orchestration
 ├── solti-ensemble/     # Support tools and shared utilities
 └── solti-score/       # Documentation and playbooks
 ```
 
-### solti-monitor
+### solti-monitoring
 Current implementation includes:
 - Metrics collection (Telegraf)
 - Time-series storage (InfluxDB)
